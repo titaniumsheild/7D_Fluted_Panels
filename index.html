@@ -1,0 +1,623 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>7D Fluted Panels · PVC Interiors Catalog</title>
+  <meta name="description" content="Browse 221 luxury 7D Fluted Panel designs (5 × 10 Feet · Textured Finish). Tap any panel to view in full HD.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="7D Fluted Panels · PVC Interiors Catalog">
+  <meta property="og:description" content="Browse 221 luxury 7D Fluted Panel designs (5 × 10 Feet · Textured Finish).">
+  <meta property="og:image" content="https://titaniumsheild.github.io/7D_Fluted_Panels/thumbs/og-preview.jpg">
+  <meta name="theme-color" content="#253834">
+  <style>
+    :root {
+      --bg: #f6f3ee;
+      --surface: #ffffff;
+      --ink: #253834;
+      --muted: #58635e;
+      --accent: #ba9252;
+      --accent-dark: #9c773c;
+      --border: #e5dfd5;
+      --shadow: 0 4px 16px rgba(37, 56, 52, 0.07);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 15px/1.45 system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    header {
+      padding: 28px 4% 16px;
+      border-bottom: 1px solid var(--border);
+      background: linear-gradient(180deg, #faf8f4 0%, var(--bg) 100%);
+    }
+    .brand {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px 16px;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+    .subtitle {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .controls {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(246, 243, 238, 0.94);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      padding: 12px 4%;
+      border-bottom: 1px solid var(--border);
+    }
+    .controls-inner {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .search-wrap {
+      position: relative;
+      flex: 1 1 240px;
+      max-width: 380px;
+    }
+    .search-wrap input {
+      width: 100%;
+      padding: 10px 36px 10px 14px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface);
+      color: var(--ink);
+      font: inherit;
+      outline: none;
+      transition: border-color 0.15s;
+    }
+    .search-wrap input:focus {
+      border-color: var(--accent);
+    }
+    .clear-btn {
+      position: absolute;
+      right: 8px;
+      top: 50%;
+      transform: translateY(-50%);
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-size: 18px;
+      cursor: pointer;
+      display: none;
+      padding: 4px 6px;
+    }
+    .clear-btn.visible { display: block; }
+    .count {
+      color: var(--muted);
+      font-size: 0.9rem;
+      white-space: nowrap;
+    }
+    .tabs {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-top: 10px;
+      scrollbar-width: none;
+    }
+    .tabs::-webkit-scrollbar { display: none; }
+    .tab {
+      flex: 0 0 auto;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font: 500 0.88rem/1.2 inherit;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .tab:hover {
+      border-color: var(--accent);
+    }
+    .tab.active {
+      background: var(--ink);
+      color: #fff;
+      border-color: var(--ink);
+    }
+    main {
+      padding: 20px 4% 48px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+      gap: 18px;
+    }
+    @media (min-width: 640px) {
+      main {
+        grid-template-columns: repeat(auto-fill, minmax(205px, 1fr));
+        gap: 20px;
+      }
+    }
+    .card {
+      background: var(--surface);
+      border-radius: 12px;
+      padding: 10px;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(229, 223, 213, 0.7);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.15s ease, outline-color 0.15s ease;
+      outline: 2px solid transparent;
+      text-decoration: none;
+      color: inherit;
+    }
+    .card:hover {
+      outline: 2px solid var(--accent);
+      transform: translateY(-2px);
+    }
+    .thumb-box {
+      width: 100%;
+      aspect-ratio: 1 / 2;
+      background: #f1ede6;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .thumb-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .meta {
+      padding: 9px 2px 2px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .code-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+    .code {
+      font-weight: 700;
+      font-size: 0.98rem;
+      color: var(--ink);
+    }
+    .cat-pill {
+      font-size: 0.72rem;
+      color: var(--accent-dark);
+      background: #f6efe3;
+      padding: 2px 7px;
+      border-radius: 999px;
+      font-weight: 600;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 115px;
+    }
+    .desc {
+      font-size: 0.8rem;
+      color: var(--muted);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      margin-top: 2px;
+    }
+    .empty {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 48px 16px;
+      color: var(--muted);
+    }
+    footer {
+      padding: 18px 4% 32px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    footer a {
+      color: var(--ink);
+      text-decoration: underline;
+    }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(15, 22, 20, 0.93);
+      display: none;
+      flex-direction: column;
+      color: #fff;
+    }
+    .lightbox.open {
+      display: flex;
+    }
+    .lb-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 16px;
+      gap: 12px;
+      background: rgba(0, 0, 0, 0.35);
+    }
+    .lb-title {
+      min-width: 0;
+    }
+    .lb-title b {
+      font-size: 1.05rem;
+      display: block;
+    }
+    .lb-title span {
+      font-size: 0.82rem;
+      color: #cfd6d3;
+      display: block;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .lb-close {
+      border: 0;
+      background: rgba(255, 255, 255, 0.14);
+      color: #fff;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      font-size: 22px;
+      line-height: 1;
+      cursor: pointer;
+      flex: 0 0 auto;
+    }
+    .lb-stage {
+      position: relative;
+      flex: 1 1 auto;
+      min-height: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 52px;
+    }
+    .lb-stage img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      border-radius: 6px;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+    }
+    .lb-nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      border: 0;
+      background: rgba(255, 255, 255, 0.14);
+      color: #fff;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      font-size: 22px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .lb-nav:hover, .lb-close:hover {
+      background: rgba(255, 255, 255, 0.28);
+    }
+    .lb-prev { left: 10px; }
+    .lb-next { right: 10px; }
+    .lb-bottom {
+      padding: 12px 16px;
+      background: rgba(0, 0, 0, 0.45);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .lb-info {
+      font-size: 0.85rem;
+      color: #d6dcd9;
+      flex: 1 1 240px;
+    }
+    .lb-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff;
+      text-decoration: none;
+      font: 500 0.85rem/1.2 inherit;
+      cursor: pointer;
+    }
+    .btn.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #1c2421;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div>
+        <h1>7D Fluted Panels</h1>
+        <p class="subtitle">PVC Interiors · 5 Feet × 10 Feet · Textured Finish · Tap any panel to inspect</p>
+      </div>
+    </div>
+  </header>
+
+  <div class="controls">
+    <div class="controls-inner">
+      <div class="search-wrap">
+        <input id="search" type="search" placeholder="Search code or design (e.g. 7D-1001, Krishna, Peacock)..." autocomplete="off">
+        <button id="clearSearch" class="clear-btn" aria-label="Clear search">&times;</button>
+      </div>
+      <div id="count" class="count"></div>
+    </div>
+    <div id="tabs" class="tabs"></div>
+  </div>
+
+  <main id="grid"></main>
+
+  <footer>
+    <span>7D Fluted Panels Catalog (221 Designs · 2500 × 5000 px)</span>
+    <a href="Gallery.html">Open Classic List View</a>
+  </footer>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true">
+    <div class="lb-top">
+      <div class="lb-title">
+        <b id="lbCode"></b>
+        <span id="lbCat"></span>
+      </div>
+      <button id="lbClose" class="lb-close" aria-label="Close">&times;</button>
+    </div>
+    <div class="lb-stage" id="lbStage">
+      <button id="lbPrev" class="lb-nav lb-prev" aria-label="Previous">&#8249;</button>
+      <img id="lbImg" alt="">
+      <button id="lbNext" class="lb-nav lb-next" aria-label="Next">&#8250;</button>
+    </div>
+    <div class="lb-bottom">
+      <div id="lbInfo" class="lb-info"></div>
+      <div class="lb-actions">
+        <button id="lbCopy" class="btn">Copy Link</button>
+        <a id="lbOpen" class="btn" target="_blank" rel="noopener">Full HD</a>
+        <a id="lbDownload" class="btn primary" download>Download</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const ITEMS = [{"href": "Animal And Birds/7D-1001.jpg", "title": "7D Fluted Panel – 7D-1001 | Peacock Textured Finish | 5 Feet × 10 Feet", "code": "7D-1001", "category": "Animal And Birds", "size": "2500 × 5000 px", "src": "Animal And Birds/7D-1001.jpg", "desc": "Peacock Textured Finish | 5 Feet × 10 Feet"}, {"href": "Animal And Birds/7D-1002.jpg", "title": "7D Fluted Panel – 7D-1002 | 7 Running Horses Textured Design | 5 Feet × 10 Feet", "code": "7D-1002", "category": "Animal And Birds", "size": "2500 × 5000 px", "src": "Animal And Birds/7D-1002.jpg", "desc": "7 Running Horses Textured Design | 5 Feet × 10 Feet"}, {"href": "Animal And Birds/7D-1003.jpg", "title": "7D Fluted Panel – 7D-1003 | Aggressive Lion Textured Design | 5 Feet × 10 Feet", "code": "7D-1003", "category": "Animal And Birds", "size": "2500 × 5000 px", "src": "Animal And Birds/7D-1003.jpg", "desc": "Aggressive Lion Textured Design | 5 Feet × 10 Feet"}, {"href": "Animal And Birds/7D-1004.jpg", "title": "7D Fluted Panel – 7D-1004 | Aggressive Lion Standing in Sunset | Textured Finish | 5 Feet × 10 Feet", "code": "7D-1004", "category": "Animal And Birds", "size": "2500 × 5000 px", "src": "Animal And Birds/7D-1004.jpg", "desc": "Aggressive Lion Standing in Sunset | Textured Finish | 5 Feet × 10 Feet"}, {"href": "Religious/7D-1005.jpg", "title": "7D Fluted Panel – 7D-1005 | Lord Shree Krishna Textured Design | 5 Feet × 10 Feet", "code": "7D-1005", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1005.jpg", "desc": "Lord Shree Krishna Textured Design | 5 Feet × 10 Feet"}, {"href": "Religious/7D-1006.jpg", "title": "7D Fluted Panel – 7D-1006 | Lord Shiva Nataraja Textured Design | 5 Feet × 10 Feet", "code": "7D-1006", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1006.jpg", "desc": "Lord Shiva Nataraja Textured Design | 5 Feet × 10 Feet"}, {"href": "Religious/7D-1007.jpg", "title": "7D Fluted Panel – 7D-1007 | Lord Shiva in Deep Meditation | Textured Finish | 5 Feet × 10 Feet", "code": "7D-1007", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1007.jpg", "desc": "Lord Shiva in Deep Meditation | Textured Finish | 5 Feet × 10 Feet"}, {"href": "Decorative/7D-1008.jpg", "title": "7D Fluted Panel – 7D-1008 | Elegant Golden Tree Textured Design | 5 Feet × 10 Feet", "code": "7D-1008", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1008.jpg", "desc": "Elegant Golden Tree Textured Design | 5 Feet × 10 Feet"}, {"href": "Decorative/7D-1009.jpg", "title": "7D Fluted Panel – 7D-1009 | White Tree with Orange Leaves | Textured Finish | 5 Feet × 10 Feet", "code": "7D-1009", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1009.jpg", "desc": "White Tree with Orange Leaves | Textured Finish | 5 Feet × 10 Feet"}, {"href": "Decorative/7D-1010.jpg", "title": "7D Fluted Panel – 7D-1010 | Tree with Golden Leaves & White Flowers | Textured Finish | 5 Feet × 10 Feet", "code": "7D-1010", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1010.jpg", "desc": "Tree with Golden Leaves & White Flowers | Textured Finish | 5 Feet × 10 Feet"}, {"href": "Decorative/7D-1011.jpg", "title": "7D Fluted Panel – 7D-1011 | Golden Tree in Golden Frame | Textured Finish | 5 Feet × 10 Feet", "code": "7D-1011", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1011.jpg", "desc": "Golden Tree in Golden Frame | Textured Finish | 5 Feet × 10 Feet"}, {"href": "Flowers/7D-1012.jpg", "title": "7D Fluted Panel – 7D-1012 | Metallic Golden Tree with White & Red Flowers | Textured Finish | 5 Feet × 10 Feet", "code": "7D-1012", "category": "Flowers", "size": "2500 × 5000 px", "src": "Flowers/7D-1012.jpg", "desc": "Metallic Golden Tree with White & Red Flowers | Textured Finish | 5 Feet × 10 Feet"}, {"href": "Flowers/7D-1013.jpg", "title": "7D Fluted Panel – 7D-1013 | Metallic Golden Tree with White Flowers | Textured Finish | 5 Feet × 10 Feet", "code": "7D-1013", "category": "Flowers", "size": "2500 × 5000 px", "src": "Flowers/7D-1013.jpg", "desc": "Metallic Golden Tree with White Flowers | Textured Finish | 5 Feet × 10 Feet"}, {"href": "Flowers/7D-1014.jpg", "title": "7D Fluted Panel – 7D-1014 | Metallic Golden Tree with White Flowers | Textured Finish | 5 Feet × 10 Feet", "code": "7D-1014", "category": "Flowers", "size": "2500 × 5000 px", "src": "Flowers/7D-1014.jpg", "desc": "Metallic Golden Tree with White Flowers | Textured Finish | 5 Feet × 10 Feet"}, {"href": "Flowers/7D-1015.jpg", "title": "7D Fluted Panel – 7D-1015 | Metallic Golden Tree with White Flowers & Light Background | Textured Finish | 5 Feet × 10 Feet", "code": "7D-1015", "category": "Flowers", "size": "2500 × 5000 px", "src": "Flowers/7D-1015.jpg", "desc": "Metallic Golden Tree with White Flowers & Light Background | Textured Finish | 5 Feet × 10 Feet"}, {"href": "Religious/7D-1016.jpg", "title": "7D Fluted Panel – 7D-1016 | Lord Buddha Face Textured Design | 5 Feet × 10 Feet", "code": "7D-1016", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1016.jpg", "desc": "Lord Buddha Face Textured Design | 5 Feet × 10 Feet"}, {"href": "Religious/7D-1017.jpg", "title": "7D Fluted Panel – 7D-1017 | Lord Buddha Face Abstract Art | Textured Finish | 5 Feet × 10 Feet", "code": "7D-1017", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1017.jpg", "desc": "Lord Buddha Face Abstract Art | Textured Finish | 5 Feet × 10 Feet"}, {"href": "Religious/7D-1018.jpg", "title": "7D Fluted Panel – 7D-1018 | Lord Buddha Face Hand Drawing | Textured Finish | 5 Feet × 10 Feet", "code": "7D-1018", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1018.jpg", "desc": "Lord Buddha Face Hand Drawing | Textured Finish | 5 Feet × 10 Feet"}, {"href": "Religious/7D-1019.jpg", "title": "7D Fluted Panel – 7D-1019 | Lord Ganesha Four-Armed Design with Aura | Textured Finish | 5 Feet × 10 Feet", "code": "7D-1019", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1019.jpg", "desc": "Lord Ganesha Four-Armed Design with Aura | Textured Finish | 5 Feet × 10 Feet"}, {"href": "Religious/7D-1020.jpg", "title": "7D Fluted Panel – 7D-1020 | Sitting Lord Ganesha in Pink Format | Textured Finish | 5 Feet × 10 Feet", "code": "7D-1020", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1020.jpg", "desc": "Sitting Lord Ganesha in Pink Format | Textured Finish | 5 Feet × 10 Feet"}, {"href": "Religious/7D-1021.jpg", "title": "7D Fluted Panel – 7D-1021 | Sitting Lord Ganesha with Lord Shiva & Goddess Parvati | Textured Finish | 5 Feet × 10 Feet", "code": "7D-1021", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1021.jpg", "desc": "Sitting Lord Ganesha with Lord Shiva & Goddess Parvati | Textured Finish | 5 Feet × 10 Feet"}, {"href": "Religious/7D-1022.jpg", "title": "7D Fluted Panel – 7D-1022 | Lord Hanuman with Gada – Textured Finish | 5×10 Feet", "code": "7D-1022", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1022.jpg", "desc": "Lord Hanuman with Gada – Textured Finish | 5×10 Feet"}, {"href": "Religious/7D-1023.jpg", "title": "7D Fluted Panel – 7D-1023 | Lord Hanuman Receiving Blessings from Lord Rama | 5×10 Feet Textured Finish", "code": "7D-1023", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1023.jpg", "desc": "Lord Hanuman Receiving Blessings from Lord Rama | 5×10 Feet Textured Finish"}, {"href": "Religious/7D-1024.jpg", "title": "7D Fluted Panel – 7D-1024 | Lord Hanuman Standing in Saffron Dress – 5×10 Feet", "code": "7D-1024", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1024.jpg", "desc": "Lord Hanuman Standing in Saffron Dress – 5×10 Feet"}, {"href": "Religious/7D-1025.jpg", "title": "7D Fluted Panel – 7D-1025 – Lord Venkateswara Balaji Design | 5×10 Feet | Textured Finish", "code": "7D-1025", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1025.jpg", "desc": "Lord Venkateswara Balaji Design | 5×10 Feet | Textured Finish"}, {"href": "Religious/7D-1026.jpg", "title": "7D Fluted Panel – 7D-1026 | Kaaba & Mecca Clock Tower Textured Design | 5×10 Feet", "code": "7D-1026", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1026.jpg", "desc": "Kaaba & Mecca Clock Tower Textured Design | 5×10 Feet"}, {"href": "Religious/7D-1027.jpg", "title": "7D Fluted Panel – 7D-1027 | Bluish Kaaba & Twin Tower Design | 5×10 Feet", "code": "7D-1027", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1027.jpg", "desc": "Bluish Kaaba & Twin Tower Design | 5×10 Feet"}, {"href": "Religious/7D-1028.jpg", "title": "7D Fluted Panel – 7D-1028 – Mecca Kaaba Light Outline Design | 5×10 Feet | Textured Finish", "code": "7D-1028", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1028.jpg", "desc": "Mecca Kaaba Light Outline Design | 5×10 Feet | Textured Finish"}, {"href": "Religious/7D-1029.jpg", "title": "7D Fluted Panel – 7D-1029 – Mecca Kaaba Sunburst Archway Design | 5×10 Feet | Textured Finish", "code": "7D-1029", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1029.jpg", "desc": "Mecca Kaaba Sunburst Archway Design | 5×10 Feet | Textured Finish"}, {"href": "Religious/7D-1030.jpg", "title": "7D Fluted Panel – 7D-1030 – Ayatul Kursi Golden Format | 5×10 Feet | Textured Finish", "code": "7D-1030", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1030.jpg", "desc": "Ayatul Kursi Golden Format | 5×10 Feet | Textured Finish"}, {"href": "Religious/7D-1031.jpg", "title": "7D Fluted Panel – 7D-1031 – Ayatul Kursi Golden Text with Golden Frame | 5×10 Feet | Textured Finish", "code": "7D-1031", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1031.jpg", "desc": "Ayatul Kursi Golden Text with Golden Frame | 5×10 Feet | Textured Finish"}, {"href": "Religious/7D-1033.jpg", "title": "7D Fluted Panel – 7D-1033 – Ayatul Kursi Kaaba Shape with Crescent Moon & Star | 5×10 Feet | Textured Finish", "code": "7D-1033", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1033.jpg", "desc": "Ayatul Kursi Kaaba Shape with Crescent Moon & Star | 5×10 Feet | Textured Finish"}, {"href": "Religious/7D-1034.jpg", "title": "7D Fluted Panel – 7D-1034 – Bhadra Kali Design | 5×10 Feet | Textured Finish", "code": "7D-1034", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1034.jpg", "desc": "Bhadra Kali Design | 5×10 Feet | Textured Finish"}, {"href": "Religious/7D-1035.jpg", "title": "7D Fluted Panel – 7D-1035 – Goddess Bipadtarini with Lion | 5×10 Feet | Textured Finish", "code": "7D-1035", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1035.jpg", "desc": "Goddess Bipadtarini with Lion | 5×10 Feet | Textured Finish"}, {"href": "Animal And Birds/7D-1036.jpg", "title": "7D Fluted Panel – 7D-1036 – Bluish Peacock Artistic Design | 5×10 Feet | Textured Finish", "code": "7D-1036", "category": "Animal And Birds", "size": "2500 × 5000 px", "src": "Animal And Birds/7D-1036.jpg", "desc": "Bluish Peacock Artistic Design | 5×10 Feet | Textured Finish"}, {"href": "Animal And Birds/7D-1037.jpg", "title": "7D Fluted Panel – 7D-1037 – Elegant Standing Tiger Design | 5×10 Feet | Textured Finish", "code": "7D-1037", "category": "Animal And Birds", "size": "2500 × 5000 px", "src": "Animal And Birds/7D-1037.jpg", "desc": "Elegant Standing Tiger Design | 5×10 Feet | Textured Finish"}, {"href": "Nature/7D-1038.jpg", "title": "7D Fluted Panel – 7D-1038 – Bamboo Forest Walking Path Design | 5×10 Feet | Textured Finish", "code": "7D-1038", "category": "Nature", "size": "2500 × 5000 px", "src": "Nature/7D-1038.jpg", "desc": "Bamboo Forest Walking Path Design | 5×10 Feet | Textured Finish"}, {"href": "Nature/7D-1039.jpg", "title": "7D Fluted Panel – 7D-1039 – Bamboo Forest, River Stream & Lotus Design | 5×10 Feet | Textured Finish", "code": "7D-1039", "category": "Nature", "size": "2500 × 5000 px", "src": "Nature/7D-1039.jpg", "desc": "Bamboo Forest, River Stream & Lotus Design | 5×10 Feet | Textured Finish"}, {"href": "Animal And Birds/7D-1040.jpg", "title": "7D Fluted Panel – 7D-1040 – Hornbill Bird on Tree Design | 5×10 Feet | Textured Finish", "code": "7D-1040", "category": "Animal And Birds", "size": "2500 × 5000 px", "src": "Animal And Birds/7D-1040.jpg", "desc": "Hornbill Bird on Tree Design | 5×10 Feet | Textured Finish"}, {"href": "Animal And Birds/7D-1041.jpg", "title": "7D Fluted Panel – 7D-1041 – Flying Hornbill Bird Design | 5×10 Feet | Textured Finish", "code": "7D-1041", "category": "Animal And Birds", "size": "2500 × 5000 px", "src": "Animal And Birds/7D-1041.jpg", "desc": "Flying Hornbill Bird Design | 5×10 Feet | Textured Finish"}, {"href": "Religious/7D-1042.jpg", "title": "7D Fluted Panel – 7D-1042 – Crucifixion of Jesus Christ Design | 5×10 Feet | Textured Finish", "code": "7D-1042", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1042.jpg", "desc": "Crucifixion of Jesus Christ Design | 5×10 Feet | Textured Finish"}, {"href": "Religious/7D-1043.jpg", "title": "7D Fluted Panel – 7D-1043 – Sacred Heart of Jesus Design | 5×10 Feet | Textured Finish", "code": "7D-1043", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1043.jpg", "desc": "Sacred Heart of Jesus Design | 5×10 Feet | Textured Finish"}, {"href": "Religious/7D-1044.jpg", "title": "7D Fluted Panel – 7D-1044 – Maa Durga with Lion & Mahishasur | 5×10 Feet | Textured Finish", "code": "7D-1044", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1044.jpg", "desc": "Maa Durga with Lion & Mahishasur | 5×10 Feet | Textured Finish"}, {"href": "Religious/7D-1045.jpg", "title": "7D Fluted Panel – 7D-1045 – Lord Ganesha with Lord Shiva & Goddess Parvati | 5×10 Feet | Textured Finish", "code": "7D-1045", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1045.jpg", "desc": "Lord Ganesha with Lord Shiva & Goddess Parvati | 5×10 Feet | Textured Finish"}, {"href": "Religious/7D-1046.jpg", "title": "7D Fluted Panel – 7D-1046 – Lord Jagannath Behind Wall | 5×10 Feet | Textured Finish", "code": "7D-1046", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1046.jpg", "desc": "Lord Jagannath Behind Wall | 5×10 Feet | Textured Finish"}, {"href": "Animal And Birds/7D-1047.jpg", "title": "7D Fluted Panel – 7D-1047 – Deer in Forest at Night | 5×10 Feet | Textured Finish", "code": "7D-1047", "category": "Animal And Birds", "size": "2500 × 5000 px", "src": "Animal And Birds/7D-1047.jpg", "desc": "Deer in Forest at Night | 5×10 Feet | Textured Finish"}, {"href": "Animal And Birds/7D-1048.jpg", "title": "7D Fluted Panel – 7D-1048 – Deer Standing in River Behind Hills | 5×10 Feet | Textured Finish", "code": "7D-1048", "category": "Animal And Birds", "size": "2500 × 5000 px", "src": "Animal And Birds/7D-1048.jpg", "desc": "Deer Standing in River Behind Hills | 5×10 Feet | Textured Finish"}, {"href": "Nature/7D-1049.jpg", "title": "7D Fluted Panel – 7D-1049 – Eiffel Tower at Sunset | 5×10 Feet | Textured Finish", "code": "7D-1049", "category": "Nature", "size": "2500 × 5000 px", "src": "Nature/7D-1049.jpg", "desc": "Eiffel Tower at Sunset | 5×10 Feet | Textured Finish"}, {"href": "Nature/7D-1050.jpg", "title": "7D Fluted Panel – 7D-1050 – Eiffel Tower with Cherry Blossoms | 5×10 Feet | Textured Finish", "code": "7D-1050", "category": "Nature", "size": "2500 × 5000 px", "src": "Nature/7D-1050.jpg", "desc": "Eiffel Tower with Cherry Blossoms | 5×10 Feet | Textured Finish"}, {"href": "Nature/7D-1051.jpg", "title": "7D Fluted Panel – 7D-1051 – Chinar Tree Beside Serene Lake | 5×10 Feet | Textured Finish", "code": "7D-1051", "category": "Nature", "size": "2500 × 5000 px", "src": "Nature/7D-1051.jpg", "desc": "Chinar Tree Beside Serene Lake | 5×10 Feet | Textured Finish"}, {"href": "Kids/7D-1052.jpg", "title": "7D Fluted Panel – 7D-1052 – Teddy Bear with Balloons | 5×10 Feet | Textured Finish", "code": "7D-1052", "category": "Kids", "size": "2500 × 5000 px", "src": "Kids/7D-1052.jpg", "desc": "Teddy Bear with Balloons | 5×10 Feet | Textured Finish"}, {"href": "Flowers/7D-1053.jpg", "title": "7D Fluted Panel – 7D-1053 – Blue & Golden Artificial Flowers | 5×10 Feet | Textured Finish", "code": "7D-1053", "category": "Flowers", "size": "2500 × 5000 px", "src": "Flowers/7D-1053.jpg", "desc": "Blue & Golden Artificial Flowers | 5×10 Feet | Textured Finish"}, {"href": "Animal And Birds/7D-1054.jpg", "title": "7D Fluted Panel – 7D-1054 – Peacock Sitting on Tree Branch | 5×10 Feet | Textured Finish", "code": "7D-1054", "category": "Animal And Birds", "size": "2500 × 5000 px", "src": "Animal And Birds/7D-1054.jpg", "desc": "Peacock Sitting on Tree Branch | 5×10 Feet | Textured Finish"}, {"href": "Kids/7D-1055.jpg", "title": "7D Fluted Panel – 7D-1055 – Teddy Bear with Balloons | 5×10 Feet | Textured Finish", "code": "7D-1055", "category": "Kids", "size": "2500 × 5000 px", "src": "Kids/7D-1055.jpg", "desc": "Teddy Bear with Balloons | 5×10 Feet | Textured Finish"}, {"href": "Flowers/7D-1056.jpg", "title": "7D Fluted Panel – 7D-1056 – White Flower with Golden Border & Water Droplets | 5×10 Feet | Textured Finish", "code": "7D-1056", "category": "Flowers", "size": "2500 × 5000 px", "src": "Flowers/7D-1056.jpg", "desc": "White Flower with Golden Border & Water Droplets | 5×10 Feet | Textured Finish"}, {"href": "Flowers/7D-1057.jpg", "title": "7D Fluted Panel – 7D-1057 – White Flowers with Golden Leaves | 5×10 Feet | Textured Finish", "code": "7D-1057", "category": "Flowers", "size": "2500 × 5000 px", "src": "Flowers/7D-1057.jpg", "desc": "White Flowers with Golden Leaves | 5×10 Feet | Textured Finish"}, {"href": "Kids/7D-1058.jpg", "title": "7D Fluted Panel – 7D-1058 – White, Blue & Pink Butterfly Design | 5×10 Feet | Textured Finish", "code": "7D-1058", "category": "Kids", "size": "2500 × 5000 px", "src": "Kids/7D-1058.jpg", "desc": "White, Blue & Pink Butterfly Design | 5×10 Feet | Textured Finish"}, {"href": "Kids/7D-1059.jpg", "title": "7D Fluted Panel – 7D-1059 – Multicolor Butterfly Sketch Design | 5×10 Feet | Textured Finish", "code": "7D-1059", "category": "Kids", "size": "2500 × 5000 px", "src": "Kids/7D-1059.jpg", "desc": "Multicolor Butterfly Sketch Design | 5×10 Feet | Textured Finish"}, {"href": "Kids/7D-1060.jpg", "title": "7D Fluted Panel – 7D-1060 – White & Pink Butterfly Pastel Design | 5×10 Feet | Textured Finish", "code": "7D-1060", "category": "Kids", "size": "2500 × 5000 px", "src": "Kids/7D-1060.jpg", "desc": "White & Pink Butterfly Pastel Design | 5×10 Feet | Textured Finish"}, {"href": "Kids/7D-1061.jpg", "title": "7D Fluted Panel – 7D-1061 – White & Pink Mushroom Pastel Design | 5×10 Feet | Textured Finish", "code": "7D-1061", "category": "Kids", "size": "2500 × 5000 px", "src": "Kids/7D-1061.jpg", "desc": "White & Pink Mushroom Pastel Design | 5×10 Feet | Textured Finish"}, {"href": "Kids/7D-1062.jpg", "title": "7D Fluted Panel – 7D-1062 – Teddy Bear with Multicolored Balloons | 5×10 Feet | Textured Finish", "code": "7D-1062", "category": "Kids", "size": "2500 × 5000 px", "src": "Kids/7D-1062.jpg", "desc": "Teddy Bear with Multicolored Balloons | 5×10 Feet | Textured Finish"}, {"href": "Flowers/7D-1063.jpg", "title": "7D Fluted Panel – 7D-1063 – White Flowers & Golden Leaves Design | 5×10 Feet | Textured Finish", "code": "7D-1063", "category": "Flowers", "size": "2500 × 5000 px", "src": "Flowers/7D-1063.jpg", "desc": "White Flowers & Golden Leaves Design | 5×10 Feet | Textured Finish"}, {"href": "Flowers/7D-1064.jpg", "title": "7D Fluted Panel – 7D-1064 – Blue Flowers with Golden Edges & Leaves | 5×10 Feet | Textured Finish", "code": "7D-1064", "category": "Flowers", "size": "2500 × 5000 px", "src": "Flowers/7D-1064.jpg", "desc": "Blue Flowers with Golden Edges & Leaves | 5×10 Feet | Textured Finish"}, {"href": "Flowers/7D-1065.jpg", "title": "7D Fluted Panel – 7D-1065 – White Flowers with Pearls & Golden Edges | 5×10 Feet | Textured Finish", "code": "7D-1065", "category": "Flowers", "size": "2500 × 5000 px", "src": "Flowers/7D-1065.jpg", "desc": "White Flowers with Pearls & Golden Edges | 5×10 Feet | Textured Finish"}, {"href": "Flowers/7D-1066.jpg", "title": "7D Fluted Panel – 7D-1066 – Golden Flower Vase with White Flowers & Leaves | 5×10 Feet | Textured Finish", "code": "7D-1066", "category": "Flowers", "size": "2500 × 5000 px", "src": "Flowers/7D-1066.jpg", "desc": "Golden Flower Vase with White Flowers & Leaves | 5×10 Feet | Textured Finish"}, {"href": "Decorative/7D-1067.jpg", "title": "7D Fluted Panel – 7D-1067 – Snow-Covered Christmas Tree Design | 5×10 Feet | Textured Finish", "code": "7D-1067", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1067.jpg", "desc": "Snow-Covered Christmas Tree Design | 5×10 Feet | Textured Finish"}, {"href": "Nature/7D-1068.jpg", "title": "7D Fluted Panel – 7D-1068 – Bamboo Forest & Lake Landscape | 5×10 Feet | Textured Finish", "code": "7D-1068", "category": "Nature", "size": "2500 × 5000 px", "src": "Nature/7D-1068.jpg", "desc": "Bamboo Forest & Lake Landscape | 5×10 Feet | Textured Finish"}, {"href": "Nature/7D-1069.jpg", "title": "7D Fluted Panel – 7D-1069 – Bamboo Forest, Lake & Lotus Flowers | 5×10 Feet | Textured Finish", "code": "7D-1069", "category": "Nature", "size": "2500 × 5000 px", "src": "Nature/7D-1069.jpg", "desc": "Bamboo Forest, Lake & Lotus Flowers | 5×10 Feet | Textured Finish"}, {"href": "Flowers/7D-1070.jpg", "title": "7D Fluted Panel – 7D-1070 – White, Violet & Pink Flower Bokeh Design | 5×10 Feet | Textured Finish", "code": "7D-1070", "category": "Flowers", "size": "2500 × 5000 px", "src": "Flowers/7D-1070.jpg", "desc": "White, Violet & Pink Flower Bokeh Design | 5×10 Feet | Textured Finish"}, {"href": "Nature/7D-1071.jpg", "title": "7D Fluted Panel – 7D-1071 – Snow-Covered House, Trees & River Landscape | 5×10 Feet | Textured Finish", "code": "7D-1071", "category": "Nature", "size": "2500 × 5000 px", "src": "Nature/7D-1071.jpg", "desc": "Snow-Covered House, Trees & River Landscape | 5×10 Feet | Textured Finish"}, {"href": "Morning Coffee/7D-1072.jpg", "title": "7D Fluted Panel – 7D-1072 – Morning Coffee & Croissant Design | 5×10 Feet | Textured Finish", "code": "7D-1072", "category": "Morning Coffee", "size": "2500 × 5000 px", "src": "Morning Coffee/7D-1072.jpg", "desc": "Morning Coffee & Croissant Design | 5×10 Feet | Textured Finish"}, {"href": "Morning Coffee/7D-1073.jpg", "title": "7D Fluted Panel – 7D-1073 – Morning Coffee & Muffins Design | 5×10 Feet | Textured Finish", "code": "7D-1073", "category": "Morning Coffee", "size": "2500 × 5000 px", "src": "Morning Coffee/7D-1073.jpg", "desc": "Morning Coffee & Muffins Design | 5×10 Feet | Textured Finish"}, {"href": "Morning Coffee/7D-1074.jpg", "title": "7D Fluted Panel – 7D-1074 – Morning Coffee & Croissants Design | 5×10 Feet | Textured Finish", "code": "7D-1074", "category": "Morning Coffee", "size": "2500 × 5000 px", "src": "Morning Coffee/7D-1074.jpg", "desc": "Morning Coffee & Croissants Design | 5×10 Feet | Textured Finish"}, {"href": "Morning Coffee/7D-1075.jpg", "title": "7D Fluted Panel – 7D-1075 – Coffee Cups & Muffins on Tray | 5×10 Feet | Textured Finish", "code": "7D-1075", "category": "Morning Coffee", "size": "2500 × 5000 px", "src": "Morning Coffee/7D-1075.jpg", "desc": "Coffee Cups & Muffins on Tray | 5×10 Feet | Textured Finish"}, {"href": "Religious/7D-1076.jpg", "title": "7D Fluted Panel – 7D-1076 – Goddess Kali Spiritual Design | 5×10 Feet | Textured Finish", "code": "7D-1076", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1076.jpg", "desc": "Goddess Kali Spiritual Design | 5×10 Feet | Textured Finish"}, {"href": "Religious/7D-1077.jpg", "title": "7D Fluted Panel – 7D-1077 | Lord Shri Krishna with Radiant Rays | Textured Finish", "code": "7D-1077", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1077.jpg", "desc": "Lord Shri Krishna with Radiant Rays | Textured Finish"}, {"href": "Religious/7D-1078.jpg", "title": "7D Fluted Panel – 7D-1078 | Shri Premanand Ji Maharaj Spiritual Design | Textured Finish", "code": "7D-1078", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1078.jpg", "desc": "Shri Premanand Ji Maharaj Spiritual Design | Textured Finish"}, {"href": "Decorative/7D-1079.jpg", "title": "7D Fluted Panel – 7D-1079 | Orange Golden Tree Textured Wall Panel | 5 Feet × 10 Feet", "code": "7D-1079", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1079.jpg", "desc": "Orange Golden Tree Textured Wall Panel | 5 Feet × 10 Feet"}, {"href": "Religious/7D-1080.jpg", "title": "7D Fluted Panel – 7D-1080 | Budha in Meditation Textured Wall Panel | Textured Finish", "code": "7D-1080", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1080.jpg", "desc": "Budha in Meditation Textured Wall Panel | Textured Finish"}, {"href": "Decorative/7D-1081.jpg", "title": "7D Fluted Panel – 7D-1081 | Beautiful Girl with Birds Artwork | 5 Feet × 10 Feet", "code": "7D-1081", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1081.jpg", "desc": "Beautiful Girl with Birds Artwork | 5 Feet × 10 Feet"}, {"href": "Decorative/7D-1082.jpg", "title": "7D Fluted Panel – 7D-1082 – Birds, Hills & Golden Tree Artwork | 5×10 Feet | Textured Finish", "code": "7D-1082", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1082.jpg", "desc": "Birds, Hills & Golden Tree Artwork | 5×10 Feet | Textured Finish"}, {"href": "Religious/7D-1083.jpg", "title": "7D Fluted Panel – 7D-1083 – Lord Krishna Playing Flute | 5×10 Feet | Textured Finish", "code": "7D-1083", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1083.jpg", "desc": "Lord Krishna Playing Flute | 5×10 Feet | Textured Finish"}, {"href": "Religious/7D-1084.jpg", "title": "7D Fluted Panel – 7D-1084 – Lord Krishna Playing Flute with Goddess Radha | 5×10 Feet | Textured Finish", "code": "7D-1084", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1084.jpg", "desc": "Lord Krishna Playing Flute with Goddess Radha | 5×10 Feet | Textured Finish"}, {"href": "Flowers/7D-1085.jpg", "title": "7D Fluted Panel – 7D-1085 – White & Off-White Flowers with Green Leaves and Branches | 5×10 Feet | Textured Finish", "code": "7D-1085", "category": "Flowers", "size": "2500 × 5000 px", "src": "Flowers/7D-1085.jpg", "desc": "White & Off-White Flowers with Green Leaves and Branches | 5×10 Feet | Textured Finish"}, {"href": "Decorative/7D-1086.jpg", "title": "7D Fluted Panel – 7D-1086 – Golden Deer with Golden Trees, White Flowers & River Scene | 5×10 Feet | Textured Finish", "code": "7D-1086", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1086.jpg", "desc": "Golden Deer with Golden Trees, White Flowers & River Scene | 5×10 Feet | Textured Finish"}, {"href": "Flowers/7D-1087.jpg", "title": "7D Fluted Panel – 7D-1087 – Golden Flower with Golden Branches & Black Leaves | 5×10 Feet | Textured Finish", "code": "7D-1087", "category": "Flowers", "size": "2500 × 5000 px", "src": "Flowers/7D-1087.jpg", "desc": "Golden Flower with Golden Branches & Black Leaves | 5×10 Feet | Textured Finish"}, {"href": "Decorative/7D-1088.jpg", "title": "7D Fluted Panel – 7D-1088 – Golden Sun & Tree with Black Branches | 5×10 Feet | Textured Finish", "code": "7D-1088", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1088.jpg", "desc": "Golden Sun & Tree with Black Branches | 5×10 Feet | Textured Finish"}, {"href": "Decorative/7D-1089.jpg", "title": "7D Fluted Panel – 7D-1089 – Artistic Peacock Design | 5×10 Feet | Textured Finish", "code": "7D-1089", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1089.jpg", "desc": "Artistic Peacock Design | 5×10 Feet | Textured Finish"}, {"href": "Decorative/7D-1090.jpg", "title": "7D Fluted Panel – 7D-1090 – Golden Sparrow with Multicolor Wings | 5×10 Feet | Textured Finish", "code": "7D-1090", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1090.jpg", "desc": "Golden Sparrow with Multicolor Wings | 5×10 Feet | Textured Finish"}, {"href": "Decorative/7D-1091.jpg", "title": "7D Fluted Panel – 7D-1091 – Three African Ladies in Ethnic Dress with Hats | 5×10 Feet | Textured Finish", "code": "7D-1091", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1091.jpg", "desc": "Three African Ladies in Ethnic Dress with Hats | 5×10 Feet | Textured Finish"}, {"href": "Decorative/7D-1092.jpg", "title": "7D Fluted Panel – 7D-1092 – Metallic Wall Decor with Golden, Blue & Black Trays | 5×10 Feet | Textured Finish", "code": "7D-1092", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1092.jpg", "desc": "Metallic Wall Decor with Golden, Blue & Black Trays | 5×10 Feet | Textured Finish"}, {"href": "Decorative/7D-1093.jpg", "title": "7D Fluted Panel – 7D-1093 – Deer Face with Horns & Multicolor Flowers | 5×10 Feet | Textured Finish", "code": "7D-1093", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1093.jpg", "desc": "Deer Face with Horns & Multicolor Flowers | 5×10 Feet | Textured Finish"}, {"href": "Decorative/7D-1094.jpg", "title": "7D Fluted Panel – 7D-1094 – Beautiful Rangoli Artwork | 5×10 Feet | Textured Finish", "code": "7D-1094", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1094.jpg", "desc": "Beautiful Rangoli Artwork | 5×10 Feet | Textured Finish"}, {"href": "Decorative/7D-1095.jpg", "title": "7D Fluted Panel – 7D-1095 – Abstract Multicolor Art | 5×10 Feet | Textured Finish", "code": "7D-1095", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1095.jpg", "desc": "Abstract Multicolor Art | 5×10 Feet | Textured Finish"}, {"href": "Religious/7D-1096.jpg", "title": "7D Fluted Panel – 7D-1096 – Abstract Lord Shiva Artwork | 5×10 Feet | Textured Finish", "code": "7D-1096", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1096.jpg", "desc": "Abstract Lord Shiva Artwork | 5×10 Feet | Textured Finish"}, {"href": "Decorative/7D-1097.jpg", "title": "7D Fluted Panel – 7D-1097 – White Deer with Golden Horn, Tea Cup & Water | 5×10 Feet | Textured Finish", "code": "7D-1097", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1097.jpg", "desc": "White Deer with Golden Horn, Tea Cup & Water | 5×10 Feet | Textured Finish"}, {"href": "Animal And Birds/7D-1098.jpg", "title": "7D Fluted Panel – 7D-1098 – Multicolor Peacock Sitting on a Fountain | 5×10 Feet | Textured Finish", "code": "7D-1098", "category": "Animal And Birds", "size": "2500 × 5000 px", "src": "Animal And Birds/7D-1098.jpg", "desc": "Multicolor Peacock Sitting on a Fountain | 5×10 Feet | Textured Finish"}, {"href": "Decorative/7D-1099.jpg", "title": "7D Fluted Panel – 7D-1099 – Black & White Lady with Tree Branches Artwork | 5×10 Feet | Textured Finish", "code": "7D-1099", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1099.jpg", "desc": "Black & White Lady with Tree Branches Artwork | 5×10 Feet | Textured Finish"}, {"href": "Decorative/7D-1100.jpg", "title": "7D Fluted Panel – 7D-1100 – White Lady with Blue Hair, Navy Blue Hat & Golden Leaves | 5×10 Feet | Textured Finish", "code": "7D-1100", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1100.jpg", "desc": "White Lady with Blue Hair, Navy Blue Hat & Golden Leaves | 5×10 Feet | Textured Finish"}, {"href": "Religious/7D-1101.jpg", "title": "7D Fluted Panel – 7D-1101 – Buddha in Meditation with Golden Frame | 5×10 Feet | Textured Finish", "code": "7D-1101", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1101.jpg", "desc": "Buddha in Meditation with Golden Frame | 5×10 Feet | Textured Finish"}, {"href": "Religious/7D-1102.jpg", "title": "7D Fluted Panel – 7D-1102 – Lord Krishna Holding Radha’s Foot | 5×10 Feet | Textured Finish", "code": "7D-1102", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1102.jpg", "desc": "Lord Krishna Holding Radha’s Foot | 5×10 Feet | Textured Finish"}, {"href": "Decorative/7D-1103.jpg", "title": "7D Fluted Panel – 7D-1103 – Red Tree, House & Golden Road Oil Painting | 5×10 Feet | Textured Finish", "code": "7D-1103", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1103.jpg", "desc": "Red Tree, House & Golden Road Oil Painting | 5×10 Feet | Textured Finish"}, {"href": "Decorative/7D-1104.jpg", "title": "7D Fluted Panel – 7D-1104 – Golden & White Feather Abstract Art | 5×10 Feet | Textured Finish", "code": "7D-1104", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1104.jpg", "desc": "Golden & White Feather Abstract Art | 5×10 Feet | Textured Finish"}, {"href": "Animal And Birds/7D-1105.jpg", "title": "7D Fluted Panel – 7D-1105 – Golden Peacock Sitting on Golden Ring | 5×10 Feet | Textured Finish", "code": "7D-1105", "category": "Animal And Birds", "size": "2500 × 5000 px", "src": "Animal And Birds/7D-1105.jpg", "desc": "Golden Peacock Sitting on Golden Ring | 5×10 Feet | Textured Finish"}, {"href": "Decorative/7D-1106.jpg", "title": "7D Fluted Panel – 7D-1106 – Beautiful Peacock Feather | 5×10 Feet | Textured Finish", "code": "7D-1106", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1106.jpg", "desc": "Beautiful Peacock Feather | 5×10 Feet | Textured Finish"}, {"href": "Decorative/7D-1107.jpg", "title": "7D Fluted Panel – 7D-1107 – Beautiful Artistic Multicolour Peacock | 5×10 Feet | Textured Finish", "code": "7D-1107", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1107.jpg", "desc": "Beautiful Artistic Multicolour Peacock | 5×10 Feet | Textured Finish"}, {"href": "Decorative/7D-1108.jpg", "title": "7D Fluted Panel – 7D-1108 – Dark Woman Carrying Lanterns | 5×10 Feet | Textured Finish", "code": "7D-1108", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1108.jpg", "desc": "Dark Woman Carrying Lanterns | 5×10 Feet | Textured Finish"}, {"href": "Religious/7D-1109.jpg", "title": "7D Fluted Panel – 7D-1109 – Golden Buddha Face Surrounded by Clouds | 5×10 Feet | Textured Finish", "code": "7D-1109", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1109.jpg", "desc": "Golden Buddha Face Surrounded by Clouds | 5×10 Feet | Textured Finish"}, {"href": "Religious/7D-1110.jpg", "title": "7D Fluted Panel – 7D-1110 – Buddha Sitting in Meditation Pose | 5×10 Feet | Textured Finish", "code": "7D-1110", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1110.jpg", "desc": "Buddha Sitting in Meditation Pose | 5×10 Feet | Textured Finish"}, {"href": "Decorative/7D-1111.jpg", "title": "7D Fluted Panel – 7D-1111 – White & Golden Floral Ring Art | 5×10 Feet | Textured Finish", "code": "7D-1111", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1111.jpg", "desc": "White & Golden Floral Ring Art | 5×10 Feet | Textured Finish"}, {"href": "Decorative/7D-1112.jpg", "title": "7D Fluted Panel – 7D-1112 – Golden Leaves Tree | 5×10 Feet | Textured Finish", "code": "7D-1112", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1112.jpg", "desc": "Golden Leaves Tree | 5×10 Feet | Textured Finish"}, {"href": "Animal And Birds/7D-1113.jpg", "title": "7D Fluted Panel – 7D-1113 – Multi Colour 7 Horses | 5×10 Feet | Textured Finish", "code": "7D-1113", "category": "Animal And Birds", "size": "2500 × 5000 px", "src": "Animal And Birds/7D-1113.jpg", "desc": "Multi Colour 7 Horses | 5×10 Feet | Textured Finish"}, {"href": "Animal And Birds/7D-1114.jpg", "title": "7D Fluted Panel – 7D-1114 – Woman with Black Horse | 5×10 Feet | Textured Finish", "code": "7D-1114", "category": "Animal And Birds", "size": "2500 × 5000 px", "src": "Animal And Birds/7D-1114.jpg", "desc": "Woman with Black Horse | 5×10 Feet | Textured Finish"}, {"href": "Decorative/7D-1115.jpg", "title": "7D Fluted Panel – 7D-1115 – Man in Yellow Raincoat Walking on Water Art | 5×10 Feet | Textured Finish", "code": "7D-1115", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1115.jpg", "desc": "Man in Yellow Raincoat Walking on Water Art | 5×10 Feet | Textured Finish"}, {"href": "Decorative/7D-1116.jpg", "title": "7D Fluted Panel – 7D-1116 – Green Flower Vase Art | 5×10 Feet | Textured Finish", "code": "7D-1116", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1116.jpg", "desc": "Green Flower Vase Art | 5×10 Feet | Textured Finish"}, {"href": "Decorative/7D-1117.jpg", "title": "7D Fluted Panel – 7D-1117 – Black Flower Vase with Orange Flower | 5×10 Feet | Textured Finish", "code": "7D-1117", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1117.jpg", "desc": "Black Flower Vase with Orange Flower | 5×10 Feet | Textured Finish"}, {"href": "Decorative/7D-1118.jpg", "title": "7D Fluted Panel – 7D-1118 – Dark Blue Flower Vase with Orange Flowers | 5×10 Feet | Textured Finish", "code": "7D-1118", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1118.jpg", "desc": "Dark Blue Flower Vase with Orange Flowers | 5×10 Feet | Textured Finish"}, {"href": "Decorative/7D-1119.jpg", "title": "7D Fluted Panel – 7D-1119 – Wooden Abstract Palace & Tree Art with Orange Flowers | 5×10 Feet | Textured Finish", "code": "7D-1119", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1119.jpg", "desc": "Wooden Abstract Palace & Tree Art with Orange Flowers | 5×10 Feet | Textured Finish"}, {"href": "Animal And Birds/7D-1120.jpg", "title": "7D Fluted Panel – 7D-1120 – Brown Horse Running on Water with Moon & Clouds | 5×10 Feet | Textured Finish", "code": "7D-1120", "category": "Animal And Birds", "size": "2500 × 5000 px", "src": "Animal And Birds/7D-1120.jpg", "desc": "Brown Horse Running on Water with Moon & Clouds | 5×10 Feet | Textured Finish"}, {"href": "Decorative/7D-1121.jpg", "title": "7D Fluted Panel – 7D-1121 – Golden Lady in Dancing Pose | 5×10 Feet | Textured Finish", "code": "7D-1121", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1121.jpg", "desc": "Golden Lady in Dancing Pose | 5×10 Feet | Textured Finish"}, {"href": "Religious/7D-1122.jpg", "title": "7D Fluted Panel – 7D-1122 – Lord Krishna & Radha Hands with Flute and Peacock Feather | 5×10 Feet | Textured Finish", "code": "7D-1122", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1122.jpg", "desc": "Lord Krishna & Radha Hands with Flute and Peacock Feather | 5×10 Feet | Textured Finish"}, {"href": "Flowers/7D-1123.jpg", "title": "7D Fluted Panel – 7D-1123 – Golden Rose & Golden Flower Abstract Art | 5×10 Feet | Textured Finish", "code": "7D-1123", "category": "Flowers", "size": "2500 × 5000 px", "src": "Flowers/7D-1123.jpg", "desc": "Golden Rose & Golden Flower Abstract Art | 5×10 Feet | Textured Finish"}, {"href": "Animal And Birds/7D-1124.jpg", "title": "7D Fluted Panel – 7D-1124 – Deer in Jungle with Moonlit Night Art | 5×10 Feet | Textured Finish", "code": "7D-1124", "category": "Animal And Birds", "size": "2500 × 5000 px", "src": "Animal And Birds/7D-1124.jpg", "desc": "Deer in Jungle with Moonlit Night Art | 5×10 Feet | Textured Finish"}, {"href": "Religious/7D-1125.jpg", "title": "7D Fluted Panel – 7D-1125 – Lord Krishna's Flute with Peacock Feather Art | 5×10 Feet | Textured Finish", "code": "7D-1125", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1125.jpg", "desc": "Lord Krishna's Flute with Peacock Feather Art | 5×10 Feet | Textured Finish"}, {"href": "Decorative/7D-1126.jpg", "title": "7D Fluted Panel – 7D-1126 – Golden Crescent & Teal Bonsai Art | 5×10 Feet | Textured Finish", "code": "7D-1126", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1126.jpg", "desc": "Golden Crescent & Teal Bonsai Art | 5×10 Feet | Textured Finish"}, {"href": "Decorative/7D-1127.jpg", "title": "7D Fluted Panel – 7D-1127 – Artistic Lady in Sitting Posture | Textured Finish | 5×10 Feet", "code": "7D-1127", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1127.jpg", "desc": "Artistic Lady in Sitting Posture | Textured Finish | 5×10 Feet"}, {"href": "Nature/7D-1128.jpg", "title": "7D Fluted Panel – 7D-1128 – Waterfall & Green Tree Nature Art | Textured Finish | 5×10 Feet", "code": "7D-1128", "category": "Nature", "size": "2500 × 5000 px", "src": "Nature/7D-1128.jpg", "desc": "Waterfall & Green Tree Nature Art | Textured Finish | 5×10 Feet"}, {"href": "Animal And Birds/7D-1129.jpg", "title": "7D Fluted Panel – 7D-1129 – Lion Face with Knitting Design | Textured Finish | 5×10 Feet", "code": "7D-1129", "category": "Animal And Birds", "size": "2500 × 5000 px", "src": "Animal And Birds/7D-1129.jpg", "desc": "Lion Face with Knitting Design | Textured Finish | 5×10 Feet"}, {"href": "Animal And Birds/7D-1130.jpg", "title": "7D Fluted Panel – 7D-1130 – Multi-Colour Standing Lion Art | Textured Finish | 5×10 Feet", "code": "7D-1130", "category": "Animal And Birds", "size": "2500 × 5000 px", "src": "Animal And Birds/7D-1130.jpg", "desc": "Multi-Colour Standing Lion Art | Textured Finish | 5×10 Feet"}, {"href": "Animal And Birds/7D-1131.jpg", "title": "7D Fluted Panel – 7D-1131 – Decorated Elephant with Colorful Ornaments & Designer Clothing | Textured Finish | 5×10 Feet", "code": "7D-1131", "category": "Animal And Birds", "size": "2500 × 5000 px", "src": "Animal And Birds/7D-1131.jpg", "desc": "Decorated Elephant with Colorful Ornaments & Designer Clothing | Textured Finish | 5×10 Feet"}, {"href": "Decorative/7D-1132.jpg", "title": "7D Fluted Panel – 7D-1132 – Woolen Balloon with Woolen Clouds Art | Textured Finish | 5×10 Feet", "code": "7D-1132", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1132.jpg", "desc": "Woolen Balloon with Woolen Clouds Art | Textured Finish | 5×10 Feet"}, {"href": "Decorative/7D-1133.jpg", "title": "7D Fluted Panel – 7D-1133 – Cozy Girl with Woollen Sweater, Coffee & Camera Art | Textured Finish | 5×10 Feet", "code": "7D-1133", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1133.jpg", "desc": "Cozy Girl with Woollen Sweater, Coffee & Camera Art | Textured Finish | 5×10 Feet"}, {"href": "Nature/7D-1134.jpg", "title": "7D Fluted Panel – 7D-1134 – Blush & Grey Dandelion Art | Textured Finish | 5×10 Feet", "code": "7D-1134", "category": "Nature", "size": "2500 × 5000 px", "src": "Nature/7D-1134.jpg", "desc": "Blush & Grey Dandelion Art | Textured Finish | 5×10 Feet"}, {"href": "Nature/7D-1135.jpg", "title": "7D Fluted Panel – 7D-1135 – Bonsai Moon Design | Textured Finish | 5×10 Feet", "code": "7D-1135", "category": "Nature", "size": "2500 × 5000 px", "src": "Nature/7D-1135.jpg", "desc": "Bonsai Moon Design | Textured Finish | 5×10 Feet"}, {"href": "Religious/7D-1136.jpg", "title": "7D Fluted Panel – 7D-1136 – Colorful Ganesha Relief Art | Textured Finish | 5×10 Feet", "code": "7D-1136", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1136.jpg", "desc": "Colorful Ganesha Relief Art | Textured Finish | 5×10 Feet"}, {"href": "Flowers/7D-1137.jpg", "title": "7D Fluted Panel – 7D-1137 – Daisy Wheat Design | Textured Finish | 5×10 Feet", "code": "7D-1137", "category": "Flowers", "size": "2500 × 5000 px", "src": "Flowers/7D-1137.jpg", "desc": "Daisy Wheat Design | Textured Finish | 5×10 Feet"}, {"href": "Nature/7D-1138.jpg", "title": "7D Fluted Panel – 7D-1138 – Golden Blossom Tree | Textured Finish | 5×10 Feet", "code": "7D-1138", "category": "Nature", "size": "2500 × 5000 px", "src": "Nature/7D-1138.jpg", "desc": "Golden Blossom Tree | Textured Finish | 5×10 Feet"}, {"href": "Decorative/7D-1139.jpg", "title": "7D Fluted Panel – 7D-1139 – Golden Crescent & Teal Bonsai Art | Textured Finish | 5×10 Feet", "code": "7D-1139", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1139.jpg", "desc": "Golden Crescent & Teal Bonsai Art | Textured Finish | 5×10 Feet"}, {"href": "Nature/7D-1140.jpg", "title": "7D Fluted Panel – 7D-1140 – Golden Moon & Tree Landscape | Textured Finish | 5×10 Feet", "code": "7D-1140", "category": "Nature", "size": "2500 × 5000 px", "src": "Nature/7D-1140.jpg", "desc": "Golden Moon & Tree Landscape | Textured Finish | 5×10 Feet"}, {"href": "Religious/7D-1141.jpg", "title": "7D Fluted Panel – 7D-1141 – Hanuman Temple Design | Textured Finish | 5×10 Feet", "code": "7D-1141", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1141.jpg", "desc": "Hanuman Temple Design | Textured Finish | 5×10 Feet"}, {"href": "Flowers/7D-1142.jpg", "title": "7D Fluted Panel – 7D-1142 – Ivory & Navy Floral Art | Textured Finish | 5×10 Feet", "code": "7D-1142", "category": "Flowers", "size": "2500 × 5000 px", "src": "Flowers/7D-1142.jpg", "desc": "Ivory & Navy Floral Art | Textured Finish | 5×10 Feet"}, {"href": "Flowers/7D-1143.jpg", "title": "7D Fluted Panel – 7D-1143 – Ivory & Peach Floral Design | Textured Finish | 5×10 Feet", "code": "7D-1143", "category": "Flowers", "size": "2500 × 5000 px", "src": "Flowers/7D-1143.jpg", "desc": "Ivory & Peach Floral Design | Textured Finish | 5×10 Feet"}, {"href": "Flowers/7D-1144.jpg", "title": "7D Fluted Panel – 7D-1144 – Ivory Sage & Gold Botanical Art | Textured Finish | 5×10 Feet", "code": "7D-1144", "category": "Flowers", "size": "2500 × 5000 px", "src": "Flowers/7D-1144.jpg", "desc": "Ivory Sage & Gold Botanical Art | Textured Finish | 5×10 Feet"}, {"href": "Decorative/7D-1145.jpg", "title": "7D Fluted Panel – 7D-1145 – Navy & Gold Fan Leaf Art | Textured Finish | 5×10 Feet", "code": "7D-1145", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1145.jpg", "desc": "Navy & Gold Fan Leaf Art | Textured Finish | 5×10 Feet"}, {"href": "Decorative/7D-1146.jpg", "title": "7D Fluted Panel – 7D-1146 – Navy, Ivory & Gold Feather Art | Textured Finish | 5×10 Feet", "code": "7D-1146", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1146.jpg", "desc": "Navy, Ivory & Gold Feather Art | Textured Finish | 5×10 Feet"}, {"href": "Animal And Birds/7D-1147.jpg", "title": "7D Fluted Panel – 7D-1147 – Pink Butterfly Floral Design | Textured Finish | 5×10 Feet", "code": "7D-1147", "category": "Animal And Birds", "size": "2500 × 5000 px", "src": "Animal And Birds/7D-1147.jpg", "desc": "Pink Butterfly Floral Design | Textured Finish | 5×10 Feet"}, {"href": "Flowers/7D-1148.jpg", "title": "7D Fluted Panel – 7D-1148 – Teal & Copper Ornamental Floral Art | Textured Finish | 5×10 Feet", "code": "7D-1148", "category": "Flowers", "size": "2500 × 5000 px", "src": "Flowers/7D-1148.jpg", "desc": "Teal & Copper Ornamental Floral Art | Textured Finish | 5×10 Feet"}, {"href": "Decorative/7D-1149.jpg", "title": "7D Fluted Panel – 7D-1149 – Woman, Dog & Floral Design | Textured Finish | 5×10 Feet", "code": "7D-1149", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1149.jpg", "desc": "Woman, Dog & Floral Design | Textured Finish | 5×10 Feet"}, {"href": "Religious/7D-1150.jpg", "title": "7D Fluted Panel – 7D-1150 – Buddha Enhanced with Golden Flowers | Textured Finish | 5×10 Feet", "code": "7D-1150", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1150.jpg", "desc": "Buddha Enhanced with Golden Flowers | Textured Finish | 5×10 Feet"}, {"href": "Nature/7D-1151.jpg", "title": "7D Fluted Panel – 7D-1151 – Golden Pine Enhanced Design | Textured Finish | 5×10 Feet", "code": "7D-1151", "category": "Nature", "size": "2500 × 5000 px", "src": "Nature/7D-1151.jpg", "desc": "Golden Pine Enhanced Design | Textured Finish | 5×10 Feet"}, {"href": "Flowers/7D-1152.jpg", "title": "7D Fluted Panel – 7D-1152 – Ivory Flowers & Butterflies | Textured Finish | 5×10 Feet", "code": "7D-1152", "category": "Flowers", "size": "2500 × 5000 px", "src": "Flowers/7D-1152.jpg", "desc": "Ivory Flowers & Butterflies | Textured Finish | 5×10 Feet"}, {"href": "Flowers/7D-1153.jpg", "title": "7D Fluted Panel – 7D-1153 – Ivory & Gold Roses Enhanced | Textured Finish | 5×10 Feet", "code": "7D-1153", "category": "Flowers", "size": "2500 × 5000 px", "src": "Flowers/7D-1153.jpg", "desc": "Ivory & Gold Roses Enhanced | Textured Finish | 5×10 Feet"}, {"href": "Flowers/7D-1154.jpg", "title": "7D Fluted Panel – 7D-1154 – Ivory Lotus Enhanced | Textured Finish | 5×10 Feet", "code": "7D-1154", "category": "Flowers", "size": "2500 × 5000 px", "src": "Flowers/7D-1154.jpg", "desc": "Ivory Lotus Enhanced | Textured Finish | 5×10 Feet"}, {"href": "Flowers/7D-1155.jpg", "title": "7D Fluted Panel – 7D-1155 – Ivory Magnolias & Sage Leaves | Textured Finish | 5×10 Feet", "code": "7D-1155", "category": "Flowers", "size": "2500 × 5000 px", "src": "Flowers/7D-1155.jpg", "desc": "Ivory Magnolias & Sage Leaves | Textured Finish | 5×10 Feet"}, {"href": "Flowers/7D-1156.jpg", "title": "7D Fluted Panel – 7D-1156 – Multicolour Lotus Design | Textured Finish | 5×10 Feet", "code": "7D-1156", "category": "Flowers", "size": "2500 × 5000 px", "src": "Flowers/7D-1156.jpg", "desc": "Multicolour Lotus Design | Textured Finish | 5×10 Feet"}, {"href": "Animal And Birds/7D-1157.jpg", "title": "7D Fluted Panel – 7D-1157 – Peacock with Golden Feathers | Textured Finish | 5×10 Feet", "code": "7D-1157", "category": "Animal And Birds", "size": "2500 × 5000 px", "src": "Animal And Birds/7D-1157.jpg", "desc": "Peacock with Golden Feathers | Textured Finish | 5×10 Feet"}, {"href": "Religious/7D-1158.jpg", "title": "7D Fluted Panel – 7D-1158 – Radha Krishna Enhanced Design | Textured Finish | 5×10 Feet", "code": "7D-1158", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1158.jpg", "desc": "Radha Krishna Enhanced Design | Textured Finish | 5×10 Feet"}, {"href": "Flowers/7D-1159.jpg", "title": "7D Fluted Panel – 7D-1159 – Teal Blossoms & Golden Leaves | Textured Finish | 5×10 Feet", "code": "7D-1159", "category": "Flowers", "size": "2500 × 5000 px", "src": "Flowers/7D-1159.jpg", "desc": "Teal Blossoms & Golden Leaves | Textured Finish | 5×10 Feet"}, {"href": "Nature/7D-1160.jpg", "title": "7D Fluted Panel – 7D-1160 – Waterfall, Tree & Birds Nature Design | Textured Finish | 5×10 Feet", "code": "7D-1160", "category": "Nature", "size": "2500 × 5000 px", "src": "Nature/7D-1160.jpg", "desc": "Waterfall, Tree & Birds Nature Design | Textured Finish | 5×10 Feet"}, {"href": "Religious/7D-1161.jpg", "title": "7D Fluted Panel – 7D-1161 – Lord Krishna Design | Textured Finish | 5×10 Feet", "code": "7D-1161", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1161.jpg", "desc": "Lord Krishna Design | Textured Finish | 5×10 Feet"}, {"href": "Religious/7D-1162.jpg", "title": "7D Fluted Panel – 7D-1162 – Budha in Meditation Textured Wall Panel | Textured Finish", "code": "7D-1162", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1162.jpg", "desc": "Budha in Meditation Textured Wall Panel | Textured Finish"}, {"href": "Religious/7D-1163.jpg", "title": "7D Fluted Panel – 7D-1163 | Lord Shree Krishna Textured Design | 5 Feet × 10 Feet", "code": "7D-1163", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1163.jpg", "desc": "Lord Shree Krishna Textured Design | 5 Feet × 10 Feet"}, {"href": "Religious/7D-1164.jpg", "title": "7D Fluted Panel – 7D-1164 – Radha Krishna Enhanced Design | Textured Finish | 5×10 Feet", "code": "7D-1164", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1164.jpg", "desc": "Radha Krishna Enhanced Design | Textured Finish | 5×10 Feet"}, {"href": "Religious/7D-1165.jpg", "title": "7D Fluted Panel – 7D-1165 – Radha Krishna Enhanced Design | Textured Finish | 5×10 Feet", "code": "7D-1165", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1165.jpg", "desc": "Radha Krishna Enhanced Design | Textured Finish | 5×10 Feet"}, {"href": "Flowers/7D-1166.jpg", "title": "7D Fluted Panel – 7D-1166 – Multicolour Floral Design | Textured Finish | 5×10 Feet", "code": "7D-1166", "category": "Flowers", "size": "2500 × 5000 px", "src": "Flowers/7D-1166.jpg", "desc": "Multicolour Floral Design | Textured Finish | 5×10 Feet"}, {"href": "Religious/7D-1167.jpg", "title": "7D Fluted Panel – 7D-1167 | Lord Krishna Vishwaroop with Arjuna | Golden Bhagavad Gita Design | 5×10 Feet", "code": "7D-1167", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1167.jpg", "desc": "Lord Krishna Vishwaroop with Arjuna | Golden Bhagavad Gita Design | 5×10 Feet"}, {"href": "Animal And Birds/7D-1168.jpg", "title": "7D Fluted Panel – 7D-1168 – Cow and Calf with Pink Lotuses | Textured Finish | 5×10 Feet", "code": "7D-1168", "category": "Animal And Birds", "size": "2500 × 5000 px", "src": "Animal And Birds/7D-1168.jpg", "desc": "Cow and Calf with Pink Lotuses | Textured Finish | 5×10 Feet"}, {"href": "Animal And Birds/7D-1169.jpg", "title": "7D Fluted Panel – 7D-1169 – Golden Deer with Ginkgo Leaves | Textured Finish | 5×10 Feet", "code": "7D-1169", "category": "Animal And Birds", "size": "2500 × 5000 px", "src": "Animal And Birds/7D-1169.jpg", "desc": "Golden Deer with Ginkgo Leaves | Textured Finish | 5×10 Feet"}, {"href": "Animal And Birds/7D-1170.jpg", "title": "7D Fluted Panel – 7D-1170 – Golden Mane Lion Portrait | Textured Finish | 5×10 Feet", "code": "7D-1170", "category": "Animal And Birds", "size": "2500 × 5000 px", "src": "Animal And Birds/7D-1170.jpg", "desc": "Golden Mane Lion Portrait | Textured Finish | 5×10 Feet"}, {"href": "Animal And Birds/7D-1171.jpg", "title": "7D Fluted Panel – 7D-1171 – Multicolour Peacock with Golden Scrollwork | Textured Finish | 5×10 Feet", "code": "7D-1171", "category": "Animal And Birds", "size": "2500 × 5000 px", "src": "Animal And Birds/7D-1171.jpg", "desc": "Multicolour Peacock with Golden Scrollwork | Textured Finish | 5×10 Feet"}, {"href": "Animal And Birds/7D-1172.jpg", "title": "7D Fluted Panel – 7D-1172 – Seven White Horses Running at Sunset | Textured Finish | 5×10 Feet", "code": "7D-1172", "category": "Animal And Birds", "size": "2500 × 5000 px", "src": "Animal And Birds/7D-1172.jpg", "desc": "Seven White Horses Running at Sunset | Textured Finish | 5×10 Feet"}, {"href": "Animal And Birds/7D-1173.jpg", "title": "7D Fluted Panel – 7D-1173 – Black and White Horses with Golden Ornaments | Textured Finish | 5×10 Feet", "code": "7D-1173", "category": "Animal And Birds", "size": "2500 × 5000 px", "src": "Animal And Birds/7D-1173.jpg", "desc": "Black and White Horses with Golden Ornaments | Textured Finish | 5×10 Feet"}, {"href": "Animal And Birds/7D-1174.jpg", "title": "7D Fluted Panel – 7D-1174 – Bald Eagle with Outstretched Wings | Textured Finish | 5×10 Feet", "code": "7D-1174", "category": "Animal And Birds", "size": "2500 × 5000 px", "src": "Animal And Birds/7D-1174.jpg", "desc": "Bald Eagle with Outstretched Wings | Textured Finish | 5×10 Feet"}, {"href": "Animal And Birds/7D-1175.jpg", "title": "7D Fluted Panel – 7D-1175 – Galloping Horses with White Lead Horse | Textured Finish | 5×10 Feet", "code": "7D-1175", "category": "Animal And Birds", "size": "2500 × 5000 px", "src": "Animal And Birds/7D-1175.jpg", "desc": "Galloping Horses with White Lead Horse | Textured Finish | 5×10 Feet"}, {"href": "Religious/7D-1176.jpg", "title": "7D Fluted Panel – 7D-1176 – Radha Krishna Inspired Devotional Portrait | Textured Finish | 5×10 Feet", "code": "7D-1176", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1176.jpg", "desc": "Radha Krishna Inspired Devotional Portrait | Textured Finish | 5×10 Feet"}, {"href": "Religious/7D-1177.jpg", "title": "7D Fluted Panel – 7D-1177 – Radha and Krishna Playing Flutes | Textured Finish | 5×10 Feet", "code": "7D-1177", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1177.jpg", "desc": "Radha and Krishna Playing Flutes | Textured Finish | 5×10 Feet"}, {"href": "Religious/7D-1178.jpg", "title": "7D Fluted Panel – 7D-1178 – Lord Krishna with White Cows and Golden Halo | Textured Finish | 5×10 Feet", "code": "7D-1178", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1178.jpg", "desc": "Lord Krishna with White Cows and Golden Halo | Textured Finish | 5×10 Feet"}, {"href": "Religious/7D-1179.jpg", "title": "7D Fluted Panel – 7D-1179 – Radha and Krishna in Golden Light | Textured Finish | 5×10 Feet", "code": "7D-1179", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1179.jpg", "desc": "Radha and Krishna in Golden Light | Textured Finish | 5×10 Feet"}, {"href": "Religious/7D-1180.jpg", "title": "7D Fluted Panel – 7D-1180 – Buddha in Prayer with Antique Gold Accents | Textured Finish | 5×10 Feet", "code": "7D-1180", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1180.jpg", "desc": "Buddha in Prayer with Antique Gold Accents | Textured Finish | 5×10 Feet"}, {"href": "Religious/7D-1181.jpg", "title": "7D Fluted Panel – 7D-1181 – Meditating Buddha Beneath an Ornate Temple Arch | Textured Finish | 5×10 Feet", "code": "7D-1181", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1181.jpg", "desc": "Meditating Buddha Beneath an Ornate Temple Arch | Textured Finish | 5×10 Feet"}, {"href": "Religious/7D-1182.jpg", "title": "7D Fluted Panel – 7D-1182 – Lord Krishna Embracing a White Calf | Textured Finish | 5×10 Feet", "code": "7D-1182", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1182.jpg", "desc": "Lord Krishna Embracing a White Calf | Textured Finish | 5×10 Feet"}, {"href": "Religious/7D-1183.jpg", "title": "7D Fluted Panel – 7D-1183 – Meditating Buddha in a Pink Lotus Pond | Textured Finish | 5×10 Feet", "code": "7D-1183", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1183.jpg", "desc": "Meditating Buddha in a Pink Lotus Pond | Textured Finish | 5×10 Feet"}, {"href": "Religious/7D-1184.jpg", "title": "7D Fluted Panel – 7D-1184 – White Buddha with Lotus Relief | Textured Finish | 5×10 Feet", "code": "7D-1184", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1184.jpg", "desc": "White Buddha with Lotus Relief | Textured Finish | 5×10 Feet"}, {"href": "Flowers/7D-1185.jpg", "title": "7D Fluted Panel – 7D-1185 – Blush Floral Relief with Teal Leaves | Textured Finish | 5×10 Feet", "code": "7D-1185", "category": "Flowers", "size": "2500 × 5000 px", "src": "Flowers/7D-1185.jpg", "desc": "Blush Floral Relief with Teal Leaves | Textured Finish | 5×10 Feet"}, {"href": "Flowers/7D-1186.jpg", "title": "7D Fluted Panel – 7D-1186 – Dusty Blue and Ivory Floral Relief | Textured Finish | 5×10 Feet", "code": "7D-1186", "category": "Flowers", "size": "2500 × 5000 px", "src": "Flowers/7D-1186.jpg", "desc": "Dusty Blue and Ivory Floral Relief | Textured Finish | 5×10 Feet"}, {"href": "Flowers/7D-1187.jpg", "title": "7D Fluted Panel – 7D-1187 – Multicolour Poppy Floral Relief | Textured Finish | 5×10 Feet", "code": "7D-1187", "category": "Flowers", "size": "2500 × 5000 px", "src": "Flowers/7D-1187.jpg", "desc": "Multicolour Poppy Floral Relief | Textured Finish | 5×10 Feet"}, {"href": "Decorative/7D-1188.jpg", "title": "7D Fluted Panel – 7D-1188 – Glowing Antique Lanterns | Textured Finish | 5×10 Feet", "code": "7D-1188", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1188.jpg", "desc": "Glowing Antique Lanterns | Textured Finish | 5×10 Feet"}, {"href": "Decorative/7D-1189.jpg", "title": "7D Fluted Panel – 7D-1189 – Geometric Sailing Ship | Textured Finish | 5×10 Feet", "code": "7D-1189", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1189.jpg", "desc": "Geometric Sailing Ship | Textured Finish | 5×10 Feet"}, {"href": "Decorative/7D-1190.jpg", "title": "7D Fluted Panel – 7D-1190 – Golden Ginkgo Tree with Navy Leaves | Textured Finish | 5×10 Feet", "code": "7D-1190", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1190.jpg", "desc": "Golden Ginkgo Tree with Navy Leaves | Textured Finish | 5×10 Feet"}, {"href": "Decorative/7D-1191.jpg", "title": "7D Fluted Panel – 7D-1191 – Golden Pine Mountain Landscape | Textured Finish | 5×10 Feet", "code": "7D-1191", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1191.jpg", "desc": "Golden Pine Mountain Landscape | Textured Finish | 5×10 Feet"}, {"href": "Decorative/7D-1192.jpg", "title": "7D Fluted Panel – 7D-1192 – Pine Tree and Mountain Waterfall | Textured Finish | 5×10 Feet", "code": "7D-1192", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1192.jpg", "desc": "Pine Tree and Mountain Waterfall | Textured Finish | 5×10 Feet"}, {"href": "Decorative/7D-1193.jpg", "title": "7D Fluted Panel – 7D-1193 – Porsche 03 Motorsport Artwork | Textured Finish | 5×10 Feet", "code": "7D-1193", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1193.jpg", "desc": "Porsche 03 Motorsport Artwork | Textured Finish | 5×10 Feet"}, {"href": "Decorative/7D-1194.jpg", "title": "7D Fluted Panel – 7D-1194 – Vintage Scooters on a Sunlit Street | Textured Finish | 5×10 Feet", "code": "7D-1194", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1194.jpg", "desc": "Vintage Scooters on a Sunlit Street | Textured Finish | 5×10 Feet"}, {"href": "Decorative/7D-1195.jpg", "title": "7D Fluted Panel – 7D-1195 – Amber Moon over a Winding River | Textured Finish | 5×10 Feet", "code": "7D-1195", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1195.jpg", "desc": "Amber Moon over a Winding River | Textured Finish | 5×10 Feet"}, {"href": "Decorative/7D-1196.jpg", "title": "7D Fluted Panel – 7D-1196 – Colourful Mountain Waterfall Valley | Textured Finish | 5×10 Feet", "code": "7D-1196", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1196.jpg", "desc": "Colourful Mountain Waterfall Valley | Textured Finish | 5×10 Feet"}, {"href": "Decorative/7D-1197.jpg", "title": "7D Fluted Panel – 7D-1197 – Green Mountain Trail Landscape | Textured Finish | 5×10 Feet", "code": "7D-1197", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1197.jpg", "desc": "Green Mountain Trail Landscape | Textured Finish | 5×10 Feet"}, {"href": "Decorative/7D-1198.jpg", "title": "7D Fluted Panel – 7D-1198 – Secret Garden in the Palm of a Hand | Textured Finish | 5×10 Feet", "code": "7D-1198", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1198.jpg", "desc": "Secret Garden in the Palm of a Hand | Textured Finish | 5×10 Feet"}, {"href": "Religious/7D-1199.jpg", "title": "7D Fluted Panel – 7D-1199 | Lord Shiva with Damaru & Cobra | Textured Finish | 5 Feet × 10 Feet", "code": "7D-1199", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1199.jpg", "desc": "Lord Shiva with Damaru & Cobra | Textured Finish | 5 Feet × 10 Feet"}, {"href": "Religious/7D-1200.jpg", "title": "7D Fluted Panel – 7D-1200 | Lord Shiva with Trishul & Om Blessing | Textured Finish | 5 Feet × 10 Feet", "code": "7D-1200", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1200.jpg", "desc": "Lord Shiva with Trishul & Om Blessing | Textured Finish | 5 Feet × 10 Feet"}, {"href": "Religious/7D-1201.jpg", "title": "7D Fluted Panel – 7D-1201 | Lord Shree Krishna with Peacock Feather Crown | Textured Finish | 5 Feet × 10 Feet", "code": "7D-1201", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1201.jpg", "desc": "Lord Shree Krishna with Peacock Feather Crown | Textured Finish | 5 Feet × 10 Feet"}, {"href": "Religious/7D-1202.jpg", "title": "7D Fluted Panel – 7D-1202 | Baby Ganesha Resting in Lord Shiva’s Hand | Textured Finish | 5 Feet × 10 Feet", "code": "7D-1202", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1202.jpg", "desc": "Baby Ganesha Resting in Lord Shiva’s Hand | Textured Finish | 5 Feet × 10 Feet"}, {"href": "Religious/7D-1203.jpg", "title": "7D Fluted Panel – 7D-1203 | Baby Krishna with Flute & Calf | Textured Finish | 5 Feet × 10 Feet", "code": "7D-1203", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1203.jpg", "desc": "Baby Krishna with Flute & Calf | Textured Finish | 5 Feet × 10 Feet"}, {"href": "Religious/7D-1204.jpg", "title": "7D Fluted Panel – 7D-1204 | Baby Ganesha & Mushak Peeking Behind a Pillar | Textured Finish | 5 Feet × 10 Feet", "code": "7D-1204", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1204.jpg", "desc": "Baby Ganesha & Mushak Peeking Behind a Pillar | Textured Finish | 5 Feet × 10 Feet"}, {"href": "Religious/7D-1205.jpg", "title": "7D Fluted Panel – 7D-1205 | Trishul, Peacock Feather & Om | Textured Finish | 5 Feet × 10 Feet", "code": "7D-1205", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1205.jpg", "desc": "Trishul, Peacock Feather & Om | Textured Finish | 5 Feet × 10 Feet"}, {"href": "Religious/7D-1206.jpg", "title": "7D Fluted Panel – 7D-1206 | Radha Krishna Sculptural Art | Textured Finish | 5 Feet × 10 Feet", "code": "7D-1206", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1206.jpg", "desc": "Radha Krishna Sculptural Art | Textured Finish | 5 Feet × 10 Feet"}, {"href": "Religious/7D-1207.jpg", "title": "7D Fluted Panel – 7D-1207 | Radha Krishna Floral Art | Textured Finish | 5 Feet × 10 Feet", "code": "7D-1207", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1207.jpg", "desc": "Radha Krishna Floral Art | Textured Finish | 5 Feet × 10 Feet"}, {"href": "Religious/7D-1208.jpg", "title": "7D Fluted Panel – 7D-1208 | Lord Shree Krishna with Flute & White Calf | Paper Relief Art | 5 Feet × 10 Feet", "code": "7D-1208", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1208.jpg", "desc": "Lord Shree Krishna with Flute & White Calf | Paper Relief Art | 5 Feet × 10 Feet"}, {"href": "Religious/7D-1209.jpg", "title": "7D Fluted Panel – 7D-1209 | Lord Shree Krishna with Golden Flute | Layered Paper Art | 5 Feet × 10 Feet", "code": "7D-1209", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1209.jpg", "desc": "Lord Shree Krishna with Golden Flute | Layered Paper Art | 5 Feet × 10 Feet"}, {"href": "Religious/7D-1210.jpg", "title": "7D Fluted Panel – 7D-1210 | Lord Shree Krishna Pastel Floral Relief Art | Textured Finish | 5 Feet × 10 Feet", "code": "7D-1210", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1210.jpg", "desc": "Lord Shree Krishna Pastel Floral Relief Art | Textured Finish | 5 Feet × 10 Feet"}, {"href": "Religious/7D-1211.jpg", "title": "7D Fluted Panel – 7D-1211 | Radha Krishna Gold Filigree Art | Textured Finish | 5 Feet × 10 Feet", "code": "7D-1211", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1211.jpg", "desc": "Radha Krishna Gold Filigree Art | Textured Finish | 5 Feet × 10 Feet"}, {"href": "Religious/7D-1212.jpg", "title": "7D Fluted Panel – 7D-1212 | Radha Krishna in a Sunlit Forest | Textured Finish | 5 Feet × 10 Feet", "code": "7D-1212", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1212.jpg", "desc": "Radha Krishna in a Sunlit Forest | Textured Finish | 5 Feet × 10 Feet"}, {"href": "Religious/7D-1213.jpg", "title": "7D Fluted Panel – 7D-1213 | Lord Ganesha Rainbow Paper Relief Art | Textured Finish | 5 Feet × 10 Feet", "code": "7D-1213", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1213.jpg", "desc": "Lord Ganesha Rainbow Paper Relief Art | Textured Finish | 5 Feet × 10 Feet"}, {"href": "Religious/7D-1214.jpg", "title": "7D Fluted Panel – 7D-1214 | Lord Murugan’s Vel, Peacock & Om Mandala | Textured Finish | 5 Feet × 10 Feet", "code": "7D-1214", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1214.jpg", "desc": "Lord Murugan’s Vel, Peacock & Om Mandala | Textured Finish | 5 Feet × 10 Feet"}, {"href": "Religious/7D-1215.jpg", "title": "7D Fluted Panel – 7D-1215 | Holy Family with Mary, Joseph & Child Jesus | Textured Finish | 5 Feet × 10 Feet", "code": "7D-1215", "category": "Religious", "size": "2500 × 5000 px", "src": "Religious/7D-1215.jpg", "desc": "Holy Family with Mary, Joseph & Child Jesus | Textured Finish | 5 Feet × 10 Feet"}, {"href": "Kids/7D-1216.jpg", "title": "7D Fluted Panel – 7D-1216 | Watercolour Safari Balloon Adventure | Textured Finish | 5 Feet × 10 Feet", "code": "7D-1216", "category": "Kids", "size": "2500 × 5000 px", "src": "Kids/7D-1216.jpg", "desc": "Watercolour Safari Balloon Adventure | Textured Finish | 5 Feet × 10 Feet"}, {"href": "Kids/7D-1217.jpg", "title": "7D Fluted Panel – 7D-1217 | Watercolour Orange Balloon & Animal Friends | Textured Finish | 5 Feet × 10 Feet", "code": "7D-1217", "category": "Kids", "size": "2500 × 5000 px", "src": "Kids/7D-1217.jpg", "desc": "Watercolour Orange Balloon & Animal Friends | Textured Finish | 5 Feet × 10 Feet"}, {"href": "Kids/7D-1218.jpg", "title": "7D Fluted Panel – 7D-1218 | Colourful Giraffe Jungle Mural | Textured Finish | 5 Feet × 10 Feet", "code": "7D-1218", "category": "Kids", "size": "2500 × 5000 px", "src": "Kids/7D-1218.jpg", "desc": "Colourful Giraffe Jungle Mural | Textured Finish | 5 Feet × 10 Feet"}, {"href": "Kids/7D-1219.jpg", "title": "7D Fluted Panel – 7D-1219 | Jungle Animal Friends | Textured Finish | 5 Feet × 10 Feet", "code": "7D-1219", "category": "Kids", "size": "2500 × 5000 px", "src": "Kids/7D-1219.jpg", "desc": "Jungle Animal Friends | Textured Finish | 5 Feet × 10 Feet"}, {"href": "Kids/7D-1220.jpg", "title": "7D Fluted Panel – 7D-1220 | Eiffel Tower Felt-Style Paris Mural | Textured Finish | 5 Feet × 10 Feet", "code": "7D-1220", "category": "Kids", "size": "2500 × 5000 px", "src": "Kids/7D-1220.jpg", "desc": "Eiffel Tower Felt-Style Paris Mural | Textured Finish | 5 Feet × 10 Feet"}, {"href": "Decorative/7D-1221.jpg", "title": "7D Fluted Panel – 7D-1221 | Mauve Floral Relief Art | Textured Finish | 5 Feet × 10 Feet", "code": "7D-1221", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1221.jpg", "desc": "Mauve Floral Relief Art | Textured Finish | 5 Feet × 10 Feet"}, {"href": "Decorative/7D-1222.jpg", "title": "7D Fluted Panel – 7D-1222 | Colourful Paper Flower Art on Teal | Textured Finish | 5 Feet × 10 Feet", "code": "7D-1222", "category": "Decorative", "size": "2500 × 5000 px", "src": "Decorative/7D-1222.jpg", "desc": "Colourful Paper Flower Art on Teal | Textured Finish | 5 Feet × 10 Feet"}];
+    const CATEGORIES = ["Animal And Birds", "Decorative", "Flowers", "Kids", "Morning Coffee", "Nature", "Religious"];
+
+    const gridEl = document.getElementById('grid');
+    const tabsEl = document.getElementById('tabs');
+    const searchEl = document.getElementById('search');
+    const clearEl = document.getElementById('clearSearch');
+    const countEl = document.getElementById('count');
+
+    const lbEl = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lbImg');
+    const lbCode = document.getElementById('lbCode');
+    const lbCat = document.getElementById('lbCat');
+    const lbInfo = document.getElementById('lbInfo');
+    const lbOpen = document.getElementById('lbOpen');
+    const lbDownload = document.getElementById('lbDownload');
+    const lbCopy = document.getElementById('lbCopy');
+
+    let activeCat = 'All';
+    let query = '';
+    let filtered = ITEMS;
+    let lbIndex = -1;
+
+    function thumbPath(src) {
+      return 'thumbs/' + src;
+    }
+
+    function buildTabs() {
+      const counts = { All: ITEMS.length };
+      for (const it of ITEMS) counts[it.category] = (counts[it.category] || 0) + 1;
+      const allCats = ['All', ...CATEGORIES];
+      tabsEl.innerHTML = '';
+      for (const cat of allCats) {
+        const btn = document.createElement('button');
+        btn.className = 'tab' + (cat === activeCat ? ' active' : '');
+        btn.textContent = `${cat} (${counts[cat] || 0})`;
+        btn.onclick = () => {
+          activeCat = cat;
+          buildTabs();
+          render();
+        };
+        tabsEl.appendChild(btn);
+      }
+    }
+
+    function render() {
+      const q = query.trim().toLowerCase();
+      filtered = ITEMS.filter(it => {
+        if (activeCat !== 'All' && it.category !== activeCat) return false;
+        if (!q) return true;
+        return (
+          it.code.toLowerCase().includes(q) ||
+          it.category.toLowerCase().includes(q) ||
+          it.title.toLowerCase().includes(q)
+        );
+      });
+
+      countEl.textContent = `Showing ${filtered.length} of ${ITEMS.length} designs`;
+      clearEl.classList.toggle('visible', q.length > 0);
+
+      if (filtered.length === 0) {
+        gridEl.innerHTML = '<div class="empty">No matching designs found. Try clearing your search or category filter.</div>';
+        return;
+      }
+
+      const frag = document.createDocumentFragment();
+      filtered.forEach((it, idx) => {
+        const a = document.createElement('a');
+        a.className = 'card';
+        a.href = it.href;
+        a.title = it.title;
+        a.onclick = (e) => {
+          e.preventDefault();
+          openLightbox(idx);
+        };
+
+        const thumbBox = document.createElement('div');
+        thumbBox.className = 'thumb-box';
+        const img = document.createElement('img');
+        img.loading = 'lazy';
+        img.src = thumbPath(it.src);
+        img.alt = `${it.code} - ${it.category}`;
+        thumbBox.appendChild(img);
+
+        const meta = document.createElement('div');
+        meta.className = 'meta';
+        const codeRow = document.createElement('div');
+        codeRow.className = 'code-row';
+        const codeEl = document.createElement('span');
+        codeEl.className = 'code';
+        codeEl.textContent = it.code;
+        const catPill = document.createElement('span');
+        catPill.className = 'cat-pill';
+        catPill.textContent = it.category;
+        codeRow.append(codeEl, catPill);
+
+        const descEl = document.createElement('div');
+        descEl.className = 'desc';
+        descEl.textContent = it.desc || it.category;
+
+        meta.append(codeRow, descEl);
+        a.append(thumbBox, meta);
+        frag.appendChild(a);
+      });
+      gridEl.innerHTML = '';
+      gridEl.appendChild(frag);
+    }
+
+    function openLightbox(idx) {
+      if (idx < 0 || idx >= filtered.length) return;
+      lbIndex = idx;
+      const it = filtered[idx];
+      lbCode.textContent = it.code;
+      lbCat.textContent = `${it.category} · ${it.size}`;
+      lbInfo.textContent = it.desc || it.title;
+      lbImg.src = thumbPath(it.src);
+      lbImg.alt = it.title;
+      const fullImg = new Image();
+      fullImg.onload = () => {
+        if (lbIndex === idx && lbEl.classList.contains('open')) {
+          lbImg.src = it.src;
+        }
+      };
+      fullImg.src = it.src;
+
+      lbOpen.href = it.href;
+      lbDownload.href = it.href;
+      lbDownload.setAttribute('download', `${it.code}.jpg`);
+      lbCopy.textContent = 'Copy Link';
+
+      lbEl.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      history.replaceState(null, '', '#' + encodeURIComponent(it.code));
+    }
+
+    function closeLightbox() {
+      lbEl.classList.remove('open');
+      document.body.style.overflow = '';
+      if (location.hash) {
+        history.replaceState(null, '', location.pathname + location.search);
+      }
+    }
+
+    function stepLightbox(delta) {
+      if (!filtered.length) return;
+      const next = (lbIndex + delta + filtered.length) % filtered.length;
+      openLightbox(next);
+    }
+
+    document.getElementById('lbClose').onclick = closeLightbox;
+    document.getElementById('lbPrev').onclick = () => stepLightbox(-1);
+    document.getElementById('lbNext').onclick = () => stepLightbox(1);
+
+    lbEl.addEventListener('click', (e) => {
+      if (e.target === lbEl || e.target.id === 'lbStage') closeLightbox();
+    });
+
+    lbCopy.onclick = async () => {
+      const url = location.href;
+      try {
+        await navigator.clipboard.writeText(url);
+        lbCopy.textContent = 'Copied!';
+        setTimeout(() => (lbCopy.textContent = 'Copy Link'), 1500);
+      } catch {
+        lbCopy.textContent = url;
+      }
+    };
+
+    document.addEventListener('keydown', (e) => {
+      if (!lbEl.classList.contains('open')) return;
+      if (e.key === 'Escape') closeLightbox();
+      else if (e.key === 'ArrowLeft') stepLightbox(-1);
+      else if (e.key === 'ArrowRight') stepLightbox(1);
+    });
+
+    let touchX = null;
+    document.getElementById('lbStage').addEventListener('touchstart', (e) => {
+      touchX = e.changedTouches[0].clientX;
+    }, { passive: true });
+    document.getElementById('lbStage').addEventListener('touchend', (e) => {
+      if (touchX === null) return;
+      const dx = e.changedTouches[0].clientX - touchX;
+      touchX = null;
+      if (Math.abs(dx) > 45) stepLightbox(dx > 0 ? -1 : 1);
+    }, { passive: true });
+
+    searchEl.addEventListener('input', () => {
+      query = searchEl.value;
+      render();
+    });
+    clearEl.addEventListener('click', () => {
+      searchEl.value = '';
+      query = '';
+      render();
+      searchEl.focus();
+    });
+
+    buildTabs();
+    render();
+
+    if (location.hash) {
+      const code = decodeURIComponent(location.hash.slice(1)).toLowerCase();
+      const idx = ITEMS.findIndex(it => it.code.toLowerCase() === code);
+      if (idx !== -1) openLightbox(idx);
+    }
+  </script>
+</body>
+</html>
