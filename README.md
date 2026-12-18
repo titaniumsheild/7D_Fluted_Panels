@@ -11,3 +11,4 @@ Client-ready online gallery for **221** 7D Fluted Panel designs (`5 Feet × 10 F
 - Category filter tabs (`Animal And Birds`, `Decorative`, `Flowers`, `Kids`, `Morning Coffee`, `Nature`, `Religious`)
 - Instant search by design code (e.g. `7D-1001`) or keyword
 - Fast mobile thumbnails with full-resolution HD preview lightbox & direct shareable design links (`#7D-1001`)
+- Direct **Order on WhatsApp** flow (single or multi-design cart with quantities, customer name, city, wall size, and preview links) redirecting to `+91 8809651067`
